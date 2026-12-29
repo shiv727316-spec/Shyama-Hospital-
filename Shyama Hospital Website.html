@@ -1,0 +1,928 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0d5260">
+  <meta name="description" content="Shyama Hospital, Near Police Chowki Road, Yojna-3, Jhusi, Prayagraj, Uttar Pradesh 211019. Trusted healthcare since 1995. Call 90050 41962, 94506 13560, 86040 92906.">
+  <title>Shyama Hospital | Better Health, Brighter Future — Jhusi, Prayagraj</title>
+
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              teal: '#0d5260',
+              tealLight: '#147d82',
+              tealDark: '#093943',
+              pale: '#eaf5f3',
+              surface: '#f5faf9',
+              gold: '#e9b65a',
+              goldDark: '#c59236',
+              ink: '#14343c',
+              muted: '#556970'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif']
+          },
+          boxShadow: {
+            soft: '0 14px 40px -10px rgba(13, 82, 96, 0.12)',
+            card: '0 10px 30px -5px rgba(20, 52, 60, 0.07)'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-[#fbfdfc] text-brand-ink font-sans antialiased selection:bg-brand-teal selection:text-white">
+
+  <!-- Top Helpline & Trust Strip -->
+  <div class="bg-brand-tealDark text-white text-xs sm:text-sm py-2.5 border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2 text-teal-100">
+        <span class="inline-block w-2 h-2 rounded-full bg-brand-gold animate-pulse"></span>
+        <span>Trusted Healthcare in Yojna-3, Jhusi, Prayagraj <strong>Since 1995</strong></span>
+      </div>
+      <div class="flex flex-wrap items-center gap-x-3 gap-y-1 font-medium">
+        <span class="text-teal-200 hidden md:inline">24×7 Helpline:</span>
+        <a href="tel:+919005041962" class="hover:text-brand-gold transition flex items-center gap-1">
+          <span>📞</span> 90050 41962
+        </a>
+        <span class="text-white/30">|</span>
+        <a href="tel:+919450613560" class="hover:text-brand-gold transition">94506 13560</a>
+        <span class="text-white/30">|</span>
+        <a href="tel:+918604092906" class="hover:text-brand-gold transition">86040 92906</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-teal-900/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-4">
+      <!-- Brand Logo -->
+      <a href="#top" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-brand-teal to-brand-tealLight text-white flex items-center justify-center shadow-md group-hover:scale-105 transition">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
+          </svg>
+        </div>
+        <div>
+          <span class="block font-display font-extrabold text-lg sm:text-xl tracking-tight text-brand-teal leading-none">SHYAMA HOSPITAL</span>
+          <span class="block text-[11px] font-semibold tracking-wider uppercase text-brand-tealLight mt-1">Better Health, Brighter Future</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-brand-muted">
+        <a href="#services" class="hover:text-brand-teal transition">Services</a>
+        <a href="#surgeries" class="hover:text-brand-teal transition">Surgical Facilities</a>
+        <a href="#doctors" class="hover:text-brand-teal transition">Doctors & Timings</a>
+        <a href="#about" class="hover:text-brand-teal transition">About Us</a>
+        <a href="#appointment" class="hover:text-brand-teal transition">Book Visit</a>
+        <a href="#contact" class="hover:text-brand-teal transition">Contact</a>
+      </nav>
+
+      <!-- Header CTA & Mobile Menu Toggle -->
+      <div class="flex items-center gap-2.5">
+        <button onclick="openCallModal()" class="inline-flex items-center gap-2 bg-brand-teal hover:bg-brand-tealDark text-white text-sm font-bold px-4 sm:px-5 py-2.5 rounded-full shadow-md hover:shadow-lg transition cursor-pointer">
+          <svg class="w-4 h-4 text-brand-gold" fill="currentColor" viewBox="0 0 20 20">
+            <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
+          </svg>
+          <span>Call Helpline</span>
+        </button>
+
+        <button id="mobileMenuBtn" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl border border-teal-900/15 text-brand-teal hover:bg-brand-pale transition">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-teal-900/10 px-4 pt-3 pb-5 space-y-2 shadow-xl">
+      <a href="#services" class="mobile-link block px-3 py-2.5 rounded-xl font-semibold text-brand-ink hover:bg-brand-pale">Medical Services</a>
+      <a href="#surgeries" class="mobile-link block px-3 py-2.5 rounded-xl font-semibold text-brand-ink hover:bg-brand-pale">विशेष ऑपरेशन सुविधाएँ (Surgeries)</a>
+      <a href="#doctors" class="mobile-link block px-3 py-2.5 rounded-xl font-semibold text-brand-ink hover:bg-brand-pale">Doctors & Visiting Hours</a>
+      <a href="#about" class="mobile-link block px-3 py-2.5 rounded-xl font-semibold text-brand-ink hover:bg-brand-pale">About Shyama Hospital</a>
+      <a href="#appointment" class="mobile-link block px-3 py-2.5 rounded-xl font-semibold text-brand-ink hover:bg-brand-pale">Appointment / Callback</a>
+      <a href="#contact" class="mobile-link block px-3 py-2.5 rounded-xl font-semibold text-brand-ink hover:bg-brand-pale">Location & All Phone Numbers</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden pt-10 pb-16 sm:pt-16 sm:pb-24 bg-gradient-to-br from-[#eef7f5] via-white to-[#f6fbfa]">
+      <!-- Decorative Background Glow -->
+      <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-teal-200/30 blur-3xl pointer-events-none"></div>
+      <div class="absolute bottom-0 left-10 w-72 h-72 rounded-full bg-amber-100/40 blur-3xl pointer-events-none"></div>
+
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 relative">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <!-- Hero Left Copy -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-teal-900/10 shadow-sm text-brand-tealLight text-xs font-extrabold uppercase tracking-wider">
+              <span class="text-brand-gold text-base">✦</span>
+              <span>Compassionate Care • Serving Prayagraj Since 1995</span>
+            </div>
+
+            <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-brand-ink leading-[1.08]">
+              Trusted Healthcare for <span class="text-brand-tealLight">Every Family</span> at Shyama Hospital
+            </h1>
+
+            <p class="text-base sm:text-lg text-brand-muted max-w-2xl leading-relaxed">
+              Dedicated to your well-being in <strong class="text-brand-ink">Yojna-3, Jhusi, Prayagraj</strong>. With experienced specialists in General Medicine, Orthopedics, and Laparoscopic Surgery, we combine personal care with modern medical guidance.
+            </p>
+
+            <!-- All Three Contact Numbers Card in Hero -->
+            <div class="bg-white/90 backdrop-blur border border-teal-900/10 rounded-2xl p-4 sm:p-5 shadow-card">
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-brand-teal flex items-center gap-1.5">
+                  <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                  Direct Hospital Helpdesk Numbers (Tap to Call)
+                </span>
+                <span class="text-xs text-brand-muted hidden sm:inline">Instant Assistance</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                <a href="tel:+919005041962" class="flex items-center justify-center sm:justify-start gap-2.5 px-3.5 py-2.5 rounded-xl bg-brand-teal text-white font-bold text-sm hover:bg-brand-tealDark transition shadow-sm">
+                  <span class="text-brand-gold">☎</span>
+                  <span>90050 41962</span>
+                </a>
+                <a href="tel:+919450613560" class="flex items-center justify-center sm:justify-start gap-2.5 px-3.5 py-2.5 rounded-xl bg-brand-pale text-brand-teal font-bold text-sm border border-teal-900/10 hover:bg-teal-100/70 transition">
+                  <span>☎</span>
+                  <span>94506 13560</span>
+                </a>
+                <a href="tel:+918604092906" class="flex items-center justify-center sm:justify-start gap-2.5 px-3.5 py-2.5 rounded-xl bg-brand-pale text-brand-teal font-bold text-sm border border-teal-900/10 hover:bg-teal-100/70 transition">
+                  <span>☎</span>
+                  <span>86040 92906</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-wrap items-center gap-3.5 pt-1">
+              <a href="#appointment" class="inline-flex items-center justify-center gap-2 bg-brand-teal hover:bg-brand-tealDark text-white font-bold px-6 py-3.5 rounded-full shadow-soft transition">
+                <span>Book Doctor Consultation</span>
+                <span>→</span>
+              </a>
+              <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Shyama+Hospital%2C+Near+Police+Chowki+Road%2C+Yojna-3%2C+Jhusi%2C+Prayagraj%2C+Uttar+Pradesh+211019" class="inline-flex items-center justify-center gap-2 bg-white hover:bg-brand-pale text-brand-teal border border-teal-900/15 font-bold px-6 py-3.5 rounded-full transition">
+                <span>📍 Get Directions</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Right Photo Showcase -->
+          <div class="lg:col-span-5">
+            <div class="relative mx-auto max-w-md lg:max-w-none">
+              <div class="bg-white p-3 sm:p-4 rounded-3xl shadow-soft border border-teal-900/10 rotate-1 hover:rotate-0 transition duration-500">
+                <img
+                  src="assets/hospital-front.jpg"
+                  alt="Shyama Hospital building and signboard in Yojna-3, Jhusi, Prayagraj"
+                  class="w-full h-[320px] sm:h-[400px] object-cover rounded-2xl bg-brand-pale"
+                >
+                <!-- Floating Tag -->
+                <div class="mt-3 sm:mt-0 sm:absolute sm:bottom-7 sm:left-7 sm:right-7 bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-lg border border-teal-900/10 flex items-center justify-between gap-3">
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-brand-tealLight">Est. 1995 • Jhusi, Prayagraj</p>
+                    <p class="font-display font-extrabold text-brand-ink text-sm sm:text-base">“Better Health, Brighter Future”</p>
+                  </div>
+                  <div class="w-10 h-10 rounded-xl bg-amber-50 border border-amber-200 flex items-center justify-center text-lg shrink-0">
+                    🏥
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Info Highlights Bar -->
+    <section class="py-6 -mt-6 relative z-10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="bg-white rounded-2xl p-5 border border-teal-900/10 shadow-card flex items-start gap-4">
+            <div class="w-12 h-12 rounded-2xl bg-brand-pale text-brand-teal flex items-center justify-center text-xl shrink-0">📍</div>
+            <div>
+              <h2 class="font-bold text-brand-ink text-base">Prime Jhusi Location</h2>
+              <p class="text-sm text-brand-muted mt-0.5">Near Police Chowki Road, Yojna-3, Jhusi, Prayagraj – 211019</p>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl p-5 border border-teal-900/10 shadow-card flex items-start gap-4">
+            <div class="w-12 h-12 rounded-2xl bg-brand-pale text-brand-teal flex items-center justify-center text-xl shrink-0">📞</div>
+            <div>
+              <h2 class="font-bold text-brand-ink text-base">3 Direct Helpline Lines</h2>
+              <p class="text-sm text-brand-muted mt-0.5">
+                <a href="tel:+919005041962" class="font-semibold text-brand-teal hover:underline">90050 41962</a> •
+                <a href="tel:+919450613560" class="font-semibold text-brand-teal hover:underline">94506 13560</a> •
+                <a href="tel:+918604092906" class="font-semibold text-brand-teal hover:underline">86040 92906</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl p-5 border border-teal-900/10 shadow-card flex items-start gap-4">
+            <div class="w-12 h-12 rounded-2xl bg-amber-50 text-amber-700 flex items-center justify-center text-xl shrink-0">🩺</div>
+            <div>
+              <h2 class="font-bold text-brand-ink text-base">30+ Years of Patient Trust</h2>
+              <p class="text-sm text-brand-muted mt-0.5">Serving Prayagraj families with ethical, attentive care since 1995.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Medical Services & Care Pillars -->
+    <section id="services" class="py-16 sm:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-brand-tealLight">Patient-First Care</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-brand-ink mt-2">Medical Specialties & Healthcare Support</h2>
+          <p class="text-brand-muted mt-3">Comprehensive consultations and attentive treatment under experienced doctors for routine wellness, bone & joint health, and surgical care.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Service 1 -->
+          <div class="bg-white rounded-2xl p-6 border border-teal-900/10 shadow-card hover:-translate-y-1 transition">
+            <div class="w-12 h-12 rounded-2xl bg-teal-50 text-brand-teal flex items-center justify-center text-2xl mb-4">🩺</div>
+            <h3 class="font-display font-bold text-lg text-brand-ink">General Medicine</h3>
+            <p class="text-sm text-brand-muted mt-2 leading-relaxed">Diagnosis and management of fever, infections, blood pressure, diabetes, thyroid, and seasonal illnesses.</p>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="bg-white rounded-2xl p-6 border border-teal-900/10 shadow-card hover:-translate-y-1 transition">
+            <div class="w-12 h-12 rounded-2xl bg-amber-50 text-amber-700 flex items-center justify-center text-2xl mb-4">🦴</div>
+            <h3 class="font-display font-bold text-lg text-brand-ink">Orthopedics & Trauma</h3>
+            <p class="text-sm text-brand-muted mt-2 leading-relaxed">Specialized care for bone fractures, joint pain, arthritis, back & neck pain, and mobility rehabilitation.</p>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="bg-white rounded-2xl p-6 border border-teal-900/10 shadow-card hover:-translate-y-1 transition">
+            <div class="w-12 h-12 rounded-2xl bg-sky-50 text-sky-700 flex items-center justify-center text-2xl mb-4">🔬</div>
+            <h3 class="font-display font-bold text-lg text-brand-ink">General & Laparoscopic Surgery</h3>
+            <p class="text-sm text-brand-muted mt-2 leading-relaxed">Modern minimally invasive laparoscopic and general surgical consultations for faster recovery and comfort.</p>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="bg-white rounded-2xl p-6 border border-teal-900/10 shadow-card hover:-translate-y-1 transition">
+            <div class="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-700 flex items-center justify-center text-2xl mb-4">❤️</div>
+            <h3 class="font-display font-bold text-lg text-brand-ink">Preventive Health Checkups</h3>
+            <p class="text-sm text-brand-muted mt-2 leading-relaxed">Routine family health monitoring, senior citizen wellness guidance, and personalized recovery follow-ups.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Specialized Surgical Facilities (Hindi + English) -->
+    <section id="surgeries" class="py-16 sm:py-20 bg-white border-t border-teal-900/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-brand-pale text-brand-teal text-xs font-extrabold uppercase tracking-wider">
+            ✦ Modern Operation Facilities
+          </span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-brand-ink mt-3">
+            विशेष ऑपरेशन एवं चिकित्सा सुविधाएँ
+          </h2>
+          <p class="text-brand-tealLight font-bold text-sm sm:text-base mt-1">(Specialized Surgical Facilities)</p>
+          <p class="text-brand-muted mt-3">अनुभवी सर्जन की देखरेख में सुरक्षित, आधुनिक और किफायती ऑपरेशन सुविधाएँ।</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+          <!-- Facility 1: Laparoscopic Gallbladder & Kidney Stone Surgery -->
+          <div class="rounded-3xl p-6 sm:p-8 bg-gradient-to-br from-[#f2f9f8] to-white border border-teal-900/15 shadow-card hover:shadow-soft transition flex flex-col justify-between">
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-brand-teal text-white flex items-center justify-center text-2xl shadow-md mb-5">
+                🔬
+              </div>
+              <span class="inline-block bg-sky-100 text-sky-900 text-xs font-extrabold px-3 py-1 rounded-full mb-3">
+                Laparoscopic Surgery • दूरबीन विधि
+              </span>
+              <h3 class="font-display text-xl sm:text-2xl font-extrabold text-brand-ink leading-snug">
+                दूरबीन विधि से गालब्लेडर एवं किडनी स्टोन का ऑपरेशन
+              </h3>
+              <p class="text-sm font-bold text-brand-tealLight mt-1">
+                (Laparoscopic Gallbladder & Kidney Stone Surgery)
+              </p>
+              <p class="text-brand-muted text-sm sm:text-base mt-4 leading-relaxed">
+                दूरबीन (लैप्रोस्कोपिक) तकनीक द्वारा पित्ताशय की पथरी (गालब्लेडर स्टोन) और गुर्दे की पथरी (किडनी स्टोन) का सुरक्षित, कम दर्द और जल्दी रिकवरी वाला ऑपरेशन उपलब्ध।
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-teal-900/10 flex flex-wrap gap-2">
+              <span class="text-xs font-bold bg-white text-brand-teal px-3 py-1.5 rounded-full border border-teal-900/10">✓ कम दर्द व छोटा चीरा</span>
+              <span class="text-xs font-bold bg-white text-brand-teal px-3 py-1.5 rounded-full border border-teal-900/10">✓ जल्दी रिकवरी</span>
+              <span class="text-xs font-bold bg-white text-brand-teal px-3 py-1.5 rounded-full border border-teal-900/10">✓ सुरक्षित तकनीक</span>
+            </div>
+          </div>
+
+          <!-- Facility 2: Complete Orthopedic & Fracture Surgery -->
+          <div class="rounded-3xl p-6 sm:p-8 bg-gradient-to-br from-[#fffaf0] to-white border border-amber-500/25 shadow-card hover:shadow-soft transition flex flex-col justify-between">
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-amber-600 text-white flex items-center justify-center text-2xl shadow-md mb-5">
+                🦴
+              </div>
+              <span class="inline-block bg-amber-100 text-amber-900 text-xs font-extrabold px-3 py-1 rounded-full mb-3">
+                Orthopedic Surgery • हड्डी रोग एवं ट्रॉमा
+              </span>
+              <h3 class="font-display text-xl sm:text-2xl font-extrabold text-brand-ink leading-snug">
+                सभी प्रकार के हड्डी के ऑपरेशन
+              </h3>
+              <p class="text-sm font-bold text-amber-800 mt-1">
+                (Complete Orthopedic & Fracture Surgery)
+              </p>
+              <p class="text-brand-muted text-sm sm:text-base mt-4 leading-relaxed">
+                किसी भी प्रकार के हड्डी के फ्रैक्चर, जोड़ प्रत्यारोपण (जॉइंट प्रॉब्लम), लिगामेंट/हड्डी की चोट, रॉड/प्लेट ऑपरेशन और अन्य सभी हड्डी रोगों के विशेषज्ञ ऑपरेशन व इलाज की सुविधा।
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-amber-900/10 flex flex-wrap gap-2">
+              <span class="text-xs font-bold bg-white text-amber-900 px-3 py-1.5 rounded-full border border-amber-900/10">✓ फ्रैक्चर व रॉड/प्लेट ऑपरेशन</span>
+              <span class="text-xs font-bold bg-white text-amber-900 px-3 py-1.5 rounded-full border border-amber-900/10">✓ जॉइंट व लिगामेंट केयर</span>
+              <span class="text-xs font-bold bg-white text-amber-900 px-3 py-1.5 rounded-full border border-amber-900/10">✓ अनुभवी हड्डी रोग विशेषज्ञ</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Doctors & Visiting Hours Section -->
+    <section id="doctors" class="py-16 sm:py-20 bg-brand-surface border-y border-teal-900/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-brand-tealLight">Experienced Medical Team</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-brand-ink mt-2">Our Doctors & Visiting Hours</h2>
+          <p class="text-brand-muted mt-3">Consult with our qualified specialists during morning, afternoon, evening, and night OPD hours. Please call ahead to confirm availability.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Doctor 1 -->
+          <article class="bg-white rounded-3xl p-6 sm:p-7 border border-teal-900/10 shadow-card flex flex-col justify-between hover:border-brand-tealLight/50 transition">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="inline-block bg-brand-pale text-brand-teal text-xs font-extrabold px-3.5 py-1.5 rounded-full">General Physician</span>
+                <span class="text-xs font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full">Morning & Night OPD</span>
+              </div>
+              <h3 class="font-display text-2xl font-extrabold text-brand-ink">Dr. K.P. Yadav</h3>
+              <p class="text-brand-muted font-semibold text-sm mt-1">MBBS + MD</p>
+              <p class="text-sm text-brand-muted mt-3">Experienced internal medicine specialist providing both early-morning and late-night consultations for acute and chronic health conditions.</p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-teal-900/10 flex flex-wrap items-center justify-between gap-3">
+              <div class="space-y-1 text-brand-teal font-bold text-sm">
+                <div class="flex items-center gap-2">
+                  <span>🌅</span>
+                  <span>Morning: 6:00 AM – 7:00 AM</span>
+                </div>
+                <div class="flex items-center gap-2 text-brand-tealLight">
+                  <span>🌙</span>
+                  <span>Night: 10:30 PM – 11:15 PM</span>
+                </div>
+              </div>
+              <a href="#appointment" onclick="selectDoctor('Dr. K.P. Yadav (Morning: 6:00 AM - 7:00 AM | Night: 10:30 PM - 11:15 PM)')" class="text-xs font-extrabold text-brand-tealLight hover:text-brand-teal underline">Book Slot →</a>
+            </div>
+          </article>
+
+          <!-- Doctor 2 -->
+          <article class="bg-white rounded-3xl p-6 sm:p-7 border border-teal-900/10 shadow-card flex flex-col justify-between hover:border-brand-tealLight/50 transition">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="inline-block bg-brand-pale text-brand-teal text-xs font-extrabold px-3.5 py-1.5 rounded-full">General Physician</span>
+                <span class="text-xs font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full">Morning OPD</span>
+              </div>
+              <h3 class="font-display text-2xl font-extrabold text-brand-ink">Dr. A.K. Gupta</h3>
+              <p class="text-brand-muted font-semibold text-sm mt-1">MBBS + MD</p>
+              <p class="text-sm text-brand-muted mt-3">Dedicated physician offering thorough diagnosis, diabetes & hypertension care, and family medical guidance.</p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-teal-900/10 flex flex-wrap items-center justify-between gap-3">
+              <div class="flex items-center gap-2 text-brand-teal font-bold text-sm">
+                <span>🕒</span>
+                <span>Consultation: 9:00 AM – 10:00 AM</span>
+              </div>
+              <a href="#appointment" onclick="selectDoctor('Dr. A.K. Gupta (9:00 AM - 10:00 AM)')" class="text-xs font-extrabold text-brand-tealLight hover:text-brand-teal underline">Book Slot →</a>
+            </div>
+          </article>
+
+          <!-- Doctor 3 -->
+          <article class="bg-white rounded-3xl p-6 sm:p-7 border border-teal-900/10 shadow-card flex flex-col justify-between hover:border-brand-tealLight/50 transition">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="inline-block bg-amber-50 text-amber-800 text-xs font-extrabold px-3.5 py-1.5 rounded-full">Orthopedic Surgeon</span>
+                <span class="text-xs font-semibold text-amber-700 bg-amber-50/70 px-2.5 py-1 rounded-full">Day OPD</span>
+              </div>
+              <h3 class="font-display text-2xl font-extrabold text-brand-ink">Dr. M.S. Yadav</h3>
+              <p class="text-brand-muted font-semibold text-sm mt-1">MBBS, D. (Ortho)</p>
+              <p class="text-sm text-brand-muted mt-3">Specialist in bone fractures, joint disorders, spine care, sports injuries, and orthopedic trauma management.</p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-teal-900/10 flex flex-wrap items-center justify-between gap-3">
+              <div class="flex items-center gap-2 text-brand-teal font-bold text-sm">
+                <span>🕒</span>
+                <span>Consultation: 11:00 AM – 3:00 PM</span>
+              </div>
+              <a href="#appointment" onclick="selectDoctor('Dr. M.S. Yadav (11:00 AM - 3:00 PM)')" class="text-xs font-extrabold text-brand-tealLight hover:text-brand-teal underline">Book Slot →</a>
+            </div>
+          </article>
+
+          <!-- Doctor 4 -->
+          <article class="bg-white rounded-3xl p-6 sm:p-7 border border-teal-900/10 shadow-card flex flex-col justify-between hover:border-brand-tealLight/50 transition">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="inline-block bg-sky-50 text-sky-800 text-xs font-extrabold px-3.5 py-1.5 rounded-full">General & Laparoscopic Surgeon</span>
+                <span class="text-xs font-semibold text-sky-700 bg-sky-50/70 px-2.5 py-1 rounded-full">Evening OPD</span>
+              </div>
+              <h3 class="font-display text-2xl font-extrabold text-brand-ink">Dr. A.K. Yadav</h3>
+              <p class="text-brand-muted font-semibold text-sm mt-1">MBBS, MS</p>
+              <p class="text-sm text-brand-muted mt-3">Expert in general surgery and minimally invasive laparoscopic procedures with patient-centered post-operative care.</p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-teal-900/10 flex flex-wrap items-center justify-between gap-3">
+              <div class="flex items-center gap-2 text-brand-teal font-bold text-sm">
+                <span>🕒</span>
+                <span>Consultation: 5:00 PM – 6:00 PM</span>
+              </div>
+              <a href="#appointment" onclick="selectDoctor('Dr. A.K. Yadav (5:00 PM - 6:00 PM)')" class="text-xs font-extrabold text-brand-tealLight hover:text-brand-teal underline">Book Slot →</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Hospital Doctor Signboards Showcase (Preserving original assets with graceful fallback) -->
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="bg-white p-3 rounded-2xl border border-teal-900/10 shadow-sm">
+            <img
+              src="assets/dr-ms-yadav-sign.jpg"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=900&q=80';"
+              alt="Dr. M.S. Yadav orthopedic surgeon signboard with consultation timing"
+              class="w-full h-52 sm:h-60 object-cover rounded-xl"
+            >
+            <p class="text-xs font-semibold text-brand-muted mt-2.5 px-1">Orthopedic Department • Dr. M.S. Yadav (11:00 AM – 3:00 PM)</p>
+          </div>
+          <div class="bg-white p-3 rounded-2xl border border-teal-900/10 shadow-sm">
+            <img
+              src="assets/dr-ak-yadav-sign.jpg"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=900&q=80';"
+              alt="Dr. A.K. Yadav general and laparoscopic surgeon signboard with consultation timing"
+              class="w-full h-52 sm:h-60 object-cover rounded-xl"
+            >
+            <p class="text-xs font-semibold text-brand-muted mt-2.5 px-1">Surgical Department • Dr. A.K. Yadav (5:00 PM – 6:00 PM)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Health & Wellness Photo Gallery Section -->
+    <section id="gallery" class="py-16 sm:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-brand-tealLight">Care & Well-Being</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-brand-ink mt-2">Health, Healing & Patient Care</h2>
+          <p class="text-brand-muted mt-3">Committed to clean medical standards, accurate diagnostics, and compassionate support for every patient who walks through our doors.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Photo Card 1 -->
+          <div class="group relative rounded-3xl overflow-hidden shadow-card border border-teal-900/10 bg-white">
+            <img
+              src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=800&q=80"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x600/0d5260/ffffff?text=Compassionate+Consultation';"
+              alt="Doctor consulting attentively with a patient"
+              class="w-full h-64 object-cover group-hover:scale-105 transition duration-500"
+            >
+            <div class="p-5">
+              <span class="text-xs font-bold uppercase tracking-wider text-brand-tealLight">Personal Attention</span>
+              <h3 class="font-display font-bold text-lg text-brand-ink mt-1">Dedicated Doctor Consultations</h3>
+              <p class="text-sm text-brand-muted mt-1">Clear communication and respectful medical advice tailored to your family's health needs.</p>
+            </div>
+          </div>
+
+          <!-- Photo Card 2 -->
+          <div class="group relative rounded-3xl overflow-hidden shadow-card border border-teal-900/10 bg-white">
+            <img
+              src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=800&q=80"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x600/147d82/ffffff?text=Clinical+Diagnostics';"
+              alt="Stethoscope and modern medical diagnostic care"
+              class="w-full h-64 object-cover group-hover:scale-105 transition duration-500"
+            >
+            <div class="p-5">
+              <span class="text-xs font-bold uppercase tracking-wider text-brand-tealLight">Preventive & Acute Care</span>
+              <h3 class="font-display font-bold text-lg text-brand-ink mt-1">Accurate Clinical Assessment</h3>
+              <p class="text-sm text-brand-muted mt-1">Timely diagnosis and evidence-based treatment plans for faster, safer recovery.</p>
+        <!-- Hospital Doctor Signboards Showcase (Real Local Assets Only) -->
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="bg-white p-3 rounded-2xl border border-teal-900/10 shadow-sm">
+            <img
+              src="assets/dr-ms-yadav-sign.jpg"
+              alt="Dr. M.S. Yadav orthopedic surgeon signboard with consultation timing"
+              class="w-full h-52 sm:h-60 object-cover rounded-xl bg-brand-pale"
+            >
+            <p class="text-xs font-semibold text-brand-muted mt-2.5 px-1">Orthopedic Department • Dr. M.S. Yadav (11:00 AM – 3:00 PM)</p>
+          </div>
+          <div class="bg-white p-3 rounded-2xl border border-teal-900/10 shadow-sm">
+            <img
+              src="assets/dr-ak-yadav-sign.jpg"
+              alt="Dr. A.K. Yadav general and laparoscopic surgeon signboard with consultation timing"
+              class="w-full h-52 sm:h-60 object-cover rounded-xl bg-brand-pale"
+            >
+            <p class="text-xs font-semibold text-brand-muted mt-2.5 px-1">Surgical Department • Dr. A.K. Yadav (5:00 PM – 6:00 PM)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Shyama Hospital Section -->
+    <section id="about" class="py-16 sm:py-20 bg-white border-t border-teal-900/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div class="lg:col-span-6">
+            <div class="relative rounded-3xl overflow-hidden shadow-soft border border-teal-900/10">
+              <img
+                src="assets/hospital-front.jpg"
+                alt="Exterior view of Shyama Hospital, Jhusi, Prayagraj"
+                class="w-full h-[320px] sm:h-[380px] object-cover bg-brand-pale"
+              >
+              <div class="absolute top-4 left-4 bg-brand-teal text-white px-4 py-1.5 rounded-full text-xs font-bold shadow">
+                Serving Since 1995
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 space-y-5">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-brand-tealLight">About Shyama Hospital</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-brand-ink leading-tight">
+              Better Health,<br>Brighter Future.
+            </h2>
+            <p class="text-brand-muted leading-relaxed">
+              Established in <strong class="text-brand-ink">1995</strong>, Shyama Hospital has stood as a dependable pillar of healthcare for residents of <strong class="text-brand-ink">Yojna-3, Jhusi, and surrounding areas of Prayagraj</strong>. Guided by our motto <em>“Better Health, Brighter Future,”</em> we believe every patient deserves accessible, honest, and respectful medical care.
+            </p>
+            <p class="text-brand-muted leading-relaxed">
+              Whether you need an early morning physician consultation, orthopedic evaluation, or surgical advice, our team is ready to assist you and your loved ones.
+            </p>
+
+            <div class="p-4 sm:p-5 rounded-2xl bg-amber-50/90 border-l-4 border-brand-gold text-amber-950 text-sm">
+              <strong>Need Immediate Assistance?</strong> For urgent medical queries, doctor availability, or directions, please call any of our three hospital helpline numbers directly:
+              <div class="mt-2 flex flex-wrap gap-3 font-bold text-brand-teal">
+                <a href="tel:+919005041962" class="underline">90050 41962</a>
+                <span>•</span>
+                <a href="tel:+919450613560" class="underline">94506 13560</a>
+                <span>•</span>
+                <a href="tel:+918604092906" class="underline">86040 92906</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Appointment / Callback Inquiry Section -->
+    <section id="appointment" class="py-16 sm:py-20 bg-gradient-to-br from-brand-teal to-brand-tealDark text-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="grid lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-5 space-y-5">
+            <span class="inline-block px-3 py-1 rounded-full bg-white/10 text-brand-gold text-xs font-extrabold uppercase tracking-wider">Quick OPD Registration</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-extrabold leading-tight">Request an Appointment or Callback</h2>
+            <p class="text-teal-100 leading-relaxed">
+              Save time at the hospital desk. Fill in your details to send an instant appointment inquiry via WhatsApp or call our reception directly on any of our three numbers.
+            </p>
+
+            <div class="space-y-3 pt-2">
+              <p class="text-xs font-bold uppercase tracking-wider text-teal-200">Direct Hospital Numbers:</p>
+              <div class="flex flex-col gap-2.5">
+                <a href="tel:+919005041962" class="inline-flex items-center gap-3 bg-white/10 hover:bg-white/20 px-4 py-3 rounded-xl font-bold transition">
+                  <span class="text-brand-gold">📞</span> +91 90050 41962 <span class="text-xs font-normal text-teal-200 ml-auto">Primary Desk</span>
+                </a>
+                <a href="tel:+919450613560" class="inline-flex items-center gap-3 bg-white/10 hover:bg-white/20 px-4 py-3 rounded-xl font-bold transition">
+                  <span class="text-brand-gold">📞</span> +91 94506 13560 <span class="text-xs font-normal text-teal-200 ml-auto">OPD Helpdesk</span>
+                </a>
+                <a href="tel:+918604092906" class="inline-flex items-center gap-3 bg-white/10 hover:bg-white/20 px-4 py-3 rounded-xl font-bold transition">
+                  <span class="text-brand-gold">📞</span> +91 86040 92906 <span class="text-xs font-normal text-teal-200 ml-auto">Patient Support</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <form id="bookingForm" class="bg-white text-brand-ink rounded-3xl p-6 sm:p-8 shadow-2xl space-y-4">
+              <h3 class="font-display text-xl sm:text-2xl font-extrabold text-brand-ink">Patient Consultation Form</h3>
+              <p class="text-sm text-brand-muted">Select your preferred doctor and enter your phone number.</p>
+
+              <div class="grid sm:grid-cols-2 gap-4 pt-1">
+                <div>
+                  <label for="patientName" class="block text-xs font-bold uppercase tracking-wider text-brand-muted mb-1.5">Patient Full Name *</label>
+                  <input id="patientName" type="text" required placeholder="e.g., Ramesh Kumar" class="w-full px-4 py-3 rounded-xl border border-teal-900/15 focus:outline-none focus:ring-2 focus:ring-brand-teal text-sm">
+                </div>
+                <div>
+                  <label for="patientPhone" class="block text-xs font-bold uppercase tracking-wider text-brand-muted mb-1.5">Mobile Number *</label>
+                  <input id="patientPhone" type="tel" required placeholder="e.g., 98390 XXXXX" class="w-full px-4 py-3 rounded-xl border border-teal-900/15 focus:outline-none focus:ring-2 focus:ring-brand-teal text-sm">
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="doctorSelect" class="block text-xs font-bold uppercase tracking-wider text-brand-muted mb-1.5">Select Doctor & Timing</label>
+                  <select id="doctorSelect" class="w-full px-4 py-3 rounded-xl border border-teal-900/15 focus:outline-none focus:ring-2 focus:ring-brand-teal text-sm bg-white">
+                    <option value="Dr. K.P. Yadav (Morning: 6:00 AM - 7:00 AM | Night: 10:30 PM - 11:15 PM)">Dr. K.P. Yadav — Physician (6–7 AM | 10:30–11:15 PM)</option>
+                    <option value="Dr. A.K. Gupta (9:00 AM - 10:00 AM)">Dr. A.K. Gupta — Physician (9–10 AM)</option>
+                    <option value="Dr. M.S. Yadav (11:00 AM - 3:00 PM)">Dr. M.S. Yadav — Ortho (11 AM–3 PM)</option>
+                    <option value="Dr. A.K. Yadav (5:00 PM - 6:00 PM)">Dr. A.K. Yadav — Surgeon (5–6 PM)</option>
+                    <option value="General Inquiry">General Inquiry / Not Sure</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="visitDate" class="block text-xs font-bold uppercase tracking-wider text-brand-muted mb-1.5">Preferred Date</label>
+                  <input id="visitDate" type="date" class="w-full px-4 py-3 rounded-xl border border-teal-900/15 focus:outline-none focus:ring-2 focus:ring-brand-teal text-sm">
+                </div>
+              </div>
+
+              <div>
+                <label for="patientNote" class="block text-xs font-bold uppercase tracking-wider text-brand-muted mb-1.5">Health Concern (Optional)</label>
+                <input id="patientNote" type="text" placeholder="Briefly describe symptoms or query..." class="w-full px-4 py-3 rounded-xl border border-teal-900/15 focus:outline-none focus:ring-2 focus:ring-brand-teal text-sm">
+              </div>
+
+              <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                <button type="submit" class="flex-1 bg-brand-teal hover:bg-brand-tealDark text-white font-bold py-3.5 px-6 rounded-xl shadow-md transition cursor-pointer">
+                  Send via WhatsApp (90050 41962)
+                </button>
+                <button type="button" onclick="confirmOnPage()" class="bg-brand-pale hover:bg-teal-100 text-brand-teal font-bold py-3.5 px-5 rounded-xl border border-teal-900/10 transition cursor-pointer">
+                  Save Inquiry Here
+                </button>
+              </div>
+
+              <!-- On-page Confirmation Message Box -->
+              <div id="formFeedback" class="hidden p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-sm"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location & Complete Contact Details Section -->
+    <section id="contact" class="py-16 sm:py-20 bg-brand-pale/60">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-brand-tealLight">Reach Us Easily</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-brand-ink mt-2">Visit or Call Shyama Hospital</h2>
+          <p class="text-brand-muted mt-3">Conveniently situated near Police Chowki Road in Yojna-3, Jhusi, Prayagraj.</p>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+          <!-- Contact Information Panel -->
+          <div class="lg:col-span-6 bg-white rounded-3xl p-6 sm:p-8 border border-teal-900/10 shadow-card flex flex-col justify-between">
+            <div>
+              <h3 class="font-display text-2xl font-extrabold text-brand-ink">Hospital Contact Details</h3>
+              <p class="text-sm text-brand-muted mt-1">Connect directly with our reception desk on any of these numbers.</p>
+
+              <div class="divide-y divide-teal-900/10 mt-6">
+                <!-- Address -->
+                <div class="py-4 flex items-start gap-4">
+                  <div class="w-11 h-11 rounded-xl bg-brand-pale text-brand-teal flex items-center justify-center text-lg shrink-0">📍</div>
+                  <div>
+                    <strong class="block text-brand-ink text-sm">Hospital Address</strong>
+                    <span class="text-sm text-brand-muted">Near Police Chowki Road, Yojna-3,<br>Jhusi, Prayagraj, Uttar Pradesh 211019</span>
+                  </div>
+                </div>
+
+                <!-- All Three Phone Numbers -->
+                <div class="py-4 flex items-start gap-4">
+                  <div class="w-11 h-11 rounded-xl bg-brand-pale text-brand-teal flex items-center justify-center text-lg shrink-0">☎</div>
+                  <div class="w-full">
+                    <strong class="block text-brand-ink text-sm mb-2">Hospital Phone Numbers (All 3 Active)</strong>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+                      <a href="tel:+919005041962" class="px-3 py-2 rounded-xl bg-brand-pale hover:bg-brand-teal hover:text-white text-brand-teal font-bold text-sm text-center transition">
+                        +91 90050 41962
+                      </a>
+                      <a href="tel:+919450613560" class="px-3 py-2 rounded-xl bg-brand-pale hover:bg-brand-teal hover:text-white text-brand-teal font-bold text-sm text-center transition">
+                        +91 94506 13560
+                      </a>
+                      <a href="tel:+918604092906" class="px-3 py-2 rounded-xl bg-brand-pale hover:bg-brand-teal hover:text-white text-brand-teal font-bold text-sm text-center transition">
+                        +91 86040 92906
+                      </a>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Timings -->
+                <div class="py-4 flex items-start gap-4">
+                  <div class="w-11 h-11 rounded-xl bg-brand-pale text-brand-teal flex items-center justify-center text-lg shrink-0">🕒</div>
+                  <div>
+                    <strong class="block text-brand-ink text-sm">OPD & Consultation Hours</strong>
+                    <span class="text-sm text-brand-muted">Morning (6:00 AM – 10:00 AM), Day (11:00 AM – 3:00 PM), Evening (5:00 PM – 6:00 PM) &amp; Night (10:30 PM – 11:15 PM). Call to confirm current schedule.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-4 flex flex-wrap gap-3">
+              <a href="tel:+919005041962" class="inline-flex items-center justify-center gap-2 bg-brand-teal hover:bg-brand-tealDark text-white font-bold px-6 py-3 rounded-full shadow transition">
+                <span>☎ Call 90050 41962</span>
+              </a>
+              <button onclick="copyAllNumbers()" class="inline-flex items-center justify-center gap-2 bg-white hover:bg-brand-pale text-brand-teal border border-teal-900/15 font-bold px-5 py-3 rounded-full transition cursor-pointer">
+                <span id="copyBtnText">📋 Copy All 3 Numbers</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Interactive Google Map & Directions Card -->
+          <div class="lg:col-span-6 bg-white rounded-3xl p-6 sm:p-8 border border-teal-900/10 shadow-card flex flex-col justify-between">
+            <div class="rounded-2xl overflow-hidden border border-teal-900/10 bg-brand-surface min-h-[260px] flex-1 relative">
+              <iframe
+                title="Shyama Hospital Jhusi Prayagraj Map"
+                class="w-full h-full min-h-[260px] border-0"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://www.google.com/maps?q=Shyama+Hospital+Yojna+3+Jhusi+Prayagraj+211019&output=embed">
+              </iframe>
+            </div>
+
+            <div class="pt-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <h4 class="font-display font-bold text-lg text-brand-ink">Need Step-by-Step Navigation?</h4>
+                <p class="text-sm text-brand-muted">Open directly in Google Maps for live route guidance.</p>
+              </div>
+              <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Shyama+Hospital%2C+Near+Police+Chowki+Road%2C+Yojna-3%2C+Jhusi%2C+Prayagraj%2C+Uttar+Pradesh+211019" class="inline-flex items-center justify-center gap-2 bg-brand-teal hover:bg-brand-tealDark text-white font-bold px-5 py-3 rounded-full shadow transition shrink-0">
+                <span>Open Google Maps ↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-brand-tealDark text-teal-100 pt-12 pb-24 sm:pb-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-white/10">
+        <div>
+          <div class="flex items-center gap-2.5 text-white font-display font-extrabold text-xl">
+            <span class="w-8 h-8 rounded-lg bg-brand-tealLight flex items-center justify-center text-sm">✚</span>
+            <span>SHYAMA HOSPITAL</span>
+          </div>
+          <p class="text-sm text-teal-200 mt-3 leading-relaxed">
+            “Better Health, Brighter Future.” Serving patients in Jhusi and Prayagraj with trusted medical care since 1995.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-3">Hospital Helplines</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="tel:+919005041962" class="hover:text-brand-gold transition font-semibold">📞 +91 90050 41962</a></li>
+            <li><a href="tel:+919450613560" class="hover:text-brand-gold transition font-semibold">📞 +91 94506 13560</a></li>
+            <li><a href="tel:+918604092906" class="hover:text-brand-gold transition font-semibold">📞 +91 86040 92906</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-3">Address</h4>
+          <p class="text-sm text-teal-200 leading-relaxed">
+            Near Police Chowki Road, Yojna-3,<br>
+            Jhusi, Prayagraj, Uttar Pradesh 211019
+          </p>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-teal-300">
+        <p>© <span id="year">2026</span> Shyama Hospital, Prayagraj. All rights reserved.</p>
+        <p>Established 1995 • Yojna-3, Jhusi</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Quick-Call Bar -->
+  <div class="fixed bottom-0 inset-x-0 z-40 sm:hidden bg-white/95 backdrop-blur border-t border-teal-900/15 px-3 py-2.5 shadow-2xl">
+    <div class="grid grid-cols-3 gap-2">
+      <a href="tel:+919005041962" class="flex flex-col items-center justify-center py-1.5 px-2 rounded-xl bg-brand-teal text-white text-xs font-bold">
+        <span>☎ Call 1</span>
+        <span class="text-[11px] font-medium text-teal-100">90050 41962</span>
+      </a>
+      <a href="tel:+919450613560" class="flex flex-col items-center justify-center py-1.5 px-2 rounded-xl bg-brand-pale text-brand-teal text-xs font-bold border border-teal-900/10">
+        <span>☎ Call 2</span>
+        <span class="text-[11px] font-medium">94506 13560</span>
+      </a>
+      <a href="tel:+918604092906" class="flex flex-col items-center justify-center py-1.5 px-2 rounded-xl bg-brand-pale text-brand-teal text-xs font-bold border border-teal-900/10">
+        <span>☎ Call 3</span>
+        <span class="text-[11px] font-medium">86040 92906</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Quick Call Modal (Triggered by Header Button) -->
+  <div id="callModal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl border border-teal-900/10 relative">
+      <button onclick="closeCallModal()" aria-label="Close modal" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-brand-pale text-brand-teal flex items-center justify-center font-bold hover:bg-teal-100 transition cursor-pointer">✕</button>
+      <div class="w-12 h-12 rounded-2xl bg-brand-pale text-brand-teal flex items-center justify-center text-2xl mb-4">📞</div>
+      <h3 class="font-display text-2xl font-extrabold text-brand-ink">Call Shyama Hospital</h3>
+      <p class="text-sm text-brand-muted mt-1">Choose any of our three hospital helpline numbers below to connect directly:</p>
+
+      <div class="space-y-3 mt-5">
+        <a href="tel:+919005041962" class="flex items-center justify-between p-4 rounded-2xl bg-brand-teal text-white font-bold hover:bg-brand-tealDark transition">
+          <span>+91 90050 41962</span>
+          <span class="text-xs bg-white/20 px-2.5 py-1 rounded-full">Call Now →</span>
+        </a>
+        <a href="tel:+919450613560" class="flex items-center justify-between p-4 rounded-2xl bg-brand-pale text-brand-teal font-bold border border-teal-900/10 hover:bg-teal-100 transition">
+          <span>+91 94506 13560</span>
+          <span class="text-xs bg-white px-2.5 py-1 rounded-full">Call Now →</span>
+        </a>
+        <a href="tel:+918604092906" class="flex items-center justify-between p-4 rounded-2xl bg-brand-pale text-brand-teal font-bold border border-teal-900/10 hover:bg-teal-100 transition">
+          <span>+91 86040 92906</span>
+          <span class="text-xs bg-white px-2.5 py-1 rounded-full">Call Now →</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Set dynamic footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Set default date to today in appointment form
+    const visitDateInput = document.getElementById('visitDate');
+    if (visitDateInput) {
+      visitDateInput.value = new Date().toISOString().split('T')[0];
+    }
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Call Modal Controls
+    const callModal = document.getElementById('callModal');
+    function openCallModal() {
+      callModal.classList.remove('hidden');
+    }
+    function closeCallModal() {
+      callModal.classList.add('hidden');
+    }
+    callModal.addEventListener('click', (e) => {
+      if (e.target === callModal) closeCallModal();
+    });
+
+    // Pre-select doctor when clicking "Book Slot" on a doctor card
+    function selectDoctor(doctorLabel) {
+      const select = document.getElementById('doctorSelect');
+      if (select) {
+        select.value = doctorLabel;
+      }
+    }
+
+    // Copy all three numbers helper using execCommand for broad iFrame compatibility
+    function copyAllNumbers() {
+      const text = 'Shyama Hospital Helplines: 90050 41962, 94506 13560, 86040 92906';
+      const tempInput = document.createElement('textarea');
+      tempInput.value = text;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempInput);
+
+      const btnText = document.getElementById('copyBtnText');
+      btnText.textContent = '✓ All 3 Numbers Copied!';
+      setTimeout(() => {
+        btnText.textContent = '📋 Copy All 3 Numbers';
+      }, 2500);
+    }
+
+    // WhatsApp Appointment Submission
+    document.getElementById('bookingForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('patientName').value.trim();
+      const phone = document.getElementById('patientPhone').value.trim();
+      const doctor = document.getElementById('doctorSelect').value;
+      const date = document.getElementById('visitDate').value;
+      const note = document.getElementById('patientNote').value.trim();
+
+      const message = `Namaste Shyama Hospital,%0A*Appointment Inquiry*%0A• Name: ${encodeURIComponent(name)}%0A• Phone: ${encodeURIComponent(phone)}%0A• Doctor: ${encodeURIComponent(doctor)}%0A• Date: ${encodeURIComponent(date || 'Earliest')}${note ? `%0A• Note: ${encodeURIComponent(note)}` : ''}`;
+      window.open(`https://wa.me/919005041962?text=${message}`, '_blank', 'noopener');
+    });
+
+    // On-Page Confirmation Option
+    function confirmOnPage() {
+      const name = document.getElementById('patientName').value.trim();
+      const phone = document.getElementById('patientPhone').value.trim();
+      const doctor = document.getElementById('doctorSelect').value;
+      const feedback = document.getElementById('formFeedback');
+
+      if (!name || !phone) {
+        feedback.classList.remove('hidden', 'bg-emerald-50', 'border-emerald-200', 'text-emerald-900');
+        feedback.classList.add('bg-amber-50', 'border-amber-200', 'text-amber-900');
+        feedback.innerHTML = 'Please enter your <strong>Name</strong> and <strong>Mobile Number</strong> first.';
+        return;
+      }
+
+      feedback.classList.remove('hidden', 'bg-amber-50', 'border-amber-200', 'text-amber-900');
+      feedback.classList.add('bg-emerald-50', 'border-emerald-200', 'text-emerald-900');
+      feedback.innerHTML = `Thank you, <strong>${name}</strong>! Your inquiry for <strong>${doctor}</strong> is noted. To confirm immediately, please call <strong>90050 41962</strong>, <strong>94506 13560</strong>, or <strong>86040 92906</strong>.`;
+    }
+  </script>
+</body>
+</html>
